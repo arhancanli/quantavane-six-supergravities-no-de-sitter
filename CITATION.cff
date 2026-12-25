@@ -1,0 +1,95 @@
+cff-version: 1.2.0
+message: "If you use this paper or the program, please cite them as below. The four-dimensional SO(8) theories with a dyonic parameter are due to G. Dall'Agata, G. Inverso and M. Trigiante, arXiv:1209.0760; the three-dimensional theory is due to H. Nicolai and H. Samtleben, arXiv:hep-th/0010076; the potential in terms of the embedding tensor in four dimensions is due to B. de Wit, H. Samtleben and M. Trigiante, arXiv:0705.2101."
+title: "Six maximal supergravities with compact gauge groups in three to eight dimensions have no de Sitter critical points"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-26
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-six-supergravities-no-de-sitter"
+preferred-citation:
+  type: article
+  title: "Six maximal supergravities with compact gauge groups in three to eight dimensions have no de Sitter critical points"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-six-supergravities-no-de-sitter"
+references:
+  - type: article
+    title: "Evidence for a family of SO(8) gauged supergravity theories"
+    authors:
+      - family-names: "Dall'Agata"
+        given-names: Gianguido
+      - family-names: Inverso
+        given-names: Gianluca
+      - family-names: Trigiante
+        given-names: Mario
+    year: 2012
+    url: "https://arxiv.org/abs/1209.0760"
+  - type: article
+    title: "The maximal D=4 supergravities"
+    authors:
+      - family-names: de Wit
+        given-names: Bernard
+      - family-names: Samtleben
+        given-names: Henning
+      - family-names: Trigiante
+        given-names: Mario
+    year: 2007
+    url: "https://arxiv.org/abs/0705.2101"
+  - type: article
+    title: "On the vacua of N=8 gauged supergravity in 4 dimensions"
+    authors:
+      - family-names: "Dall'Agata"
+        given-names: Gianguido
+      - family-names: Inverso
+        given-names: Gianluca
+    year: 2012
+    url: "https://arxiv.org/abs/1112.3345"
+  - type: article
+    title: "Supergravity description of field theories on curved manifolds and a no go theorem"
+    authors:
+      - family-names: Maldacena
+        given-names: Juan
+      - family-names: Nunez
+        given-names: Carlos
+    year: 2000
+    url: "https://arxiv.org/abs/hep-th/0007018"
+  - type: article
+    title: "De Sitter space and the swampland"
+    authors:
+      - family-names: Obied
+        given-names: Georges
+      - family-names: Ooguri
+        given-names: Hirosi
+      - family-names: Spodyneiko
+        given-names: Lev
+      - family-names: Vafa
+        given-names: Cumrun
+    year: 2018
+    url: "https://arxiv.org/abs/1806.08362"
+  - type: article
+    title: "Compact and noncompact gauged maximal supergravities in three dimensions"
+    authors:
+      - family-names: Nicolai
+        given-names: Hermann
+      - family-names: Samtleben
+        given-names: Henning
+    year: 2001
+    url: "https://arxiv.org/abs/hep-th/0103032"
+  - type: article
+    title: "The domain walls of gauged maximal supergravities and their M-theory origin"
+    authors:
+      - family-names: Bergshoeff
+        given-names: Eric
+      - family-names: Nielsen
+        given-names: Mikkel
+      - family-names: Roest
+        given-names: Diederik
+    year: 2004
+    url: "https://arxiv.org/abs/hep-th/0404100"
