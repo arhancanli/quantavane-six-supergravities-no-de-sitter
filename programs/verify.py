@@ -1,5 +1,6 @@
 """Checks for the paper "Six maximal supergravities with compact gauge groups in three to eight dimensions have no
-de Sitter critical points".  Parts 1 to 6 are for four dimensions, parts 7 and 8 for the others.
+de Sitter critical points".  Parts 1 to 6 are for SO(8) in four dimensions, parts 7 and 8 for the other dimensions.
+The contractions in Section 8 of the paper have their own program, verify_contractions.py.
 
 Floating point unless a line says "exact". The proof in the paper does not depend on this program.
 Python 3 with numpy. Usage:  python3 verify.py [SEED]
@@ -352,7 +353,7 @@ for _ in range(3000):
 result("control: one p_j with the wrong sign breaks the inequality", broken > 0, "at %d of 3000 points" % broken)
 y = np.array([5., 5, 5, -23, 8, 0, 0, 0]) / 2; I = SETS.index((0, 1, 2, 3)); b = math.asin(math.sqrt(.0295)); s = point(exp_compact(b * turn[I]), 0., y)
 d = diag56(y); dX = s["X"] * (d[:, None, None] + d[None, None, :] - d[None, :, None]); radial = 2 * (dX * dual(s["X"])).sum()
-result("control: 'V grows along the ray wherever V > 0' is false (Section 10)", s["V"] > 0 and radial < 0 and s["half"] > s["V"],
+result("control: 'V grows along the ray wherever V > 0' is false (Section 11)", s["V"] > 0 and radial < 0 and s["half"] > s["V"],
        "V = %.4g, radial derivative %.4g, along theta %.4g" % (s["V"], radial, 2 * s["half"]))
 
 # ---------------------------------------------------------------- 7. dimensions 5, 6, 7, 8

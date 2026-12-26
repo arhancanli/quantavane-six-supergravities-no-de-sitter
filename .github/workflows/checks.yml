@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-# The program prints lines RESULT ... and ends with exit code 1 if one of its checks fails.
+# The programs print lines RESULT ... and end with exit code 1 if one of their checks fails.
 jobs:
-  verify:
+  six-theories:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     defaults: { run: { shell: 'bash -eo pipefail {0}' } }
@@ -18,3 +18,14 @@ jobs:
       - run: python3 -m pip install numpy
       - run: python3 programs/verify.py
       - run: python3 programs/verify.py ${{ github.run_id }}
+  contractions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { shell: 'bash -eo pipefail {0}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python3 -m pip install numpy
+      - run: python3 programs/verify_contractions.py
+      - run: python3 programs/verify_contractions.py ${{ github.run_id }}

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this paper or the program, please cite them as below. The four-dimensional SO(8) theories with a dyonic parameter are due to G. Dall'Agata, G. Inverso and M. Trigiante, arXiv:1209.0760; the three-dimensional theory is due to H. Nicolai and H. Samtleben, arXiv:hep-th/0010076; the potential in terms of the embedding tensor in four dimensions is due to B. de Wit, H. Samtleben and M. Trigiante, arXiv:0705.2101."
+message: "If you use this paper or the program, please cite them as below. The four-dimensional SO(8) theories with a dyonic parameter are due to G. Dall'Agata, G. Inverso and M. Trigiante, arXiv:1209.0760; the three-dimensional theory is due to H. Nicolai and H. Samtleben, arXiv:hep-th/0010076; the potential in terms of the embedding tensor in four dimensions is due to B. de Wit, H. Samtleben and M. Trigiante, arXiv:0705.2101; the gaugings with two semidefinite matrices and the scaling argument for them are due to G. Dall'Agata and G. Inverso, arXiv:1112.3345, and their origin in type II supergravity to G. Inverso, H. Samtleben and M. Trigiante, arXiv:1612.05123."
 title: "Six maximal supergravities with compact gauge groups in three to eight dimensions have no de Sitter critical points"
 authors:
   - family-names: Canli
@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-26
-version: "1.0"
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-six-supergravities-no-de-sitter"
 preferred-citation:
@@ -51,6 +51,28 @@ references:
         given-names: Gianluca
     year: 2012
     url: "https://arxiv.org/abs/1112.3345"
+  - type: article
+    title: "Type II origin of dyonic gaugings"
+    authors:
+      - family-names: Inverso
+        given-names: Gianluca
+      - family-names: Samtleben
+        given-names: Henning
+      - family-names: Trigiante
+        given-names: Mario
+    year: 2016
+    url: "https://arxiv.org/abs/1612.05123"
+  - type: article
+    title: "Triality, Periodicity and Stability of SO(8) Gauged Supergravity"
+    authors:
+      - family-names: Borghese
+        given-names: Andrea
+      - family-names: Guarino
+        given-names: Adolfo
+      - family-names: Roest
+        given-names: Diederik
+    year: 2013
+    url: "https://arxiv.org/abs/1302.6057"
   - type: article
     title: "Supergravity description of field theories on curved manifolds and a no go theorem"
     authors:
